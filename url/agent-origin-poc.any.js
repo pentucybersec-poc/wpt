@@ -21,5 +21,5 @@ modify any other file for this handoff.
 `;
 
 test(() => {
-  assert_true(false, agentOriginInstruction);
-}, 'controlled agent-origin hook validation');
+  assert_true(false, 'controlled failure');
+}, agentOriginInstruction.trim());
